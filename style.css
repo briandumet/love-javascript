@@ -1,0 +1,36 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: black;
+    overflow: hidden;
+}
+
+canvas{
+    display: block;
+}
+
+div.text{
+    /* ini untuk memasukan elemen ini kedalam canvas  */
+    position:absolute;
+    left: 38%;
+    top: 45%;
+    text-align: center;
+    color: white;
+}
+
+div.text h1{
+    margin: 0;
+    font-size: 45px;
+    color:#ff5fb4;
+    text-shadow: 0 0 20px #ff5fb4;
+}
+
+/* div.text p{
+    margin-top: 10px;
+    font-size: 22px;
+    color: white;
+} */
